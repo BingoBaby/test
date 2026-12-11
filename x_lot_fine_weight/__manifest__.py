@@ -5,6 +5,8 @@
     'category': 'Inventory/Inventory',
     'license': 'LGPL-3',
     'depends': ['stock'],
-    'data': [],
+    'data': [
+        'security/x_lot_fine_weight_security.xml',
+    ],
     'installable': True,
 }
