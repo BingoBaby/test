@@ -7,6 +7,7 @@
     'depends': ['stock'],
     'data': [
         'security/x_lot_fine_weight_security.xml',
+        'views/stock_lot_views.xml',
     ],
     'installable': True,
 }
